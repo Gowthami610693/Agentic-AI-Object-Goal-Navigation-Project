@@ -1,0 +1,4 @@
+flask>=3.0
+numpy>=1.26
+pytest>=8.0
+opencv-python>=4.9   # optional: only for navigation/camera.py
